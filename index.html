@@ -1,60 +1,295 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Nova Devices | Sample</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nova Devicesのミニマルデバイスを紹介するECサンプルサイトです。" />
+  <title>Nova Devices | ミニマルデバイスストア</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<header class="nav">
-<div class="logo">Nova</div>
-<nav>
-<a href="#features">製品</a>
-<a href="#store">ストア</a>
-<a href="#support">サポート</a>
-</nav>
-</header>
+  <header class="nav" aria-label="サイトヘッダー">
+    <a class="logo" href="#top" aria-label="Nova Devices ホーム">
+      <span class="logo-mark" aria-hidden="true"></span>
+      Nova
+    </a>
+    <nav aria-label="メインナビゲーション">
+      <a href="#features">特徴</a>
+      <a href="#use-cases">活用</a>
+      <a href="#store">ストア</a>
+      <a href="#specs">仕様</a>
+      <a href="#support">サポート</a>
+    </nav>
+  </header>
 
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Nova Devices</p>
+        <h1 id="hero-title">持ち歩く仕事環境を、もっと軽く。</h1>
+        <p class="lead">Novaは、外出先でのメモ、資料確認、オンライン会議をすばやく整えるミニマルデバイスです。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#store">ラインナップを見る</a>
+          <a class="btn ghost" href="#support">相談する</a>
+        </div>
+      </div>
+      <div class="device-stage" aria-label="Nova Oneの製品イメージ">
+        <div class="device">
+          <div class="device-screen">
+            <div class="status-row">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="screen-title">Today</div>
+            <div class="screen-card wide"></div>
+            <div class="screen-grid">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+        <div class="device-shadow" aria-hidden="true"></div>
+      </div>
+    </section>
 
-<section class="hero">
-<h1>次世代のミニマルデバイス</h1>
-<p>手のひらサイズに、力を。</p>
-<a class="btn" href="#store">今すぐ見る</a>
-</section>
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="eyebrow">Features</p>
+        <h2 id="features-title">毎日使う道具として、必要なことだけを研ぎ澄ます。</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">01</span>
+          <h3>640gの軽量ボディ</h3>
+          <p>バッグに入れても負担になりにくい薄型設計。移動が多い日でも自然に持ち出せます。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">02</span>
+          <h3>12時間バッテリー</h3>
+          <p>朝の打ち合わせから夜のレビューまで、充電を気にせず作業を続けられます。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">03</span>
+          <h3>静かな集中モード</h3>
+          <p>通知、明るさ、音量をワンタップで調整。作業に入るまでの小さな手間を減らします。</p>
+        </article>
+      </div>
+    </section>
 
+    <section id="use-cases" class="use-cases" aria-labelledby="use-cases-title">
+      <div class="section-heading">
+        <p class="eyebrow">Use cases</p>
+        <h2 id="use-cases-title">働く場所が変わっても、同じテンポで始められる。</h2>
+      </div>
+      <div class="case-layout">
+        <article class="case-main">
+          <p class="tag">Remote work</p>
+          <h3>カフェ、出張先、サテライトオフィス。どこでも自分の作業環境へ。</h3>
+          <p>クラウドメモ、カレンダー、会議リンクをホーム画面に集約。移動の多い日でも、席に着いてから作業開始までの時間を短くします。</p>
+        </article>
+        <div class="case-list">
+          <article>
+            <span>01</span>
+            <h3>商談前の資料確認</h3>
+            <p>片手で資料を開き、要点だけをすばやくチェックできます。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>会議中のメモ整理</h3>
+            <p>音声メモと手書きメモを同じプロジェクトに保存できます。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>移動中のタスク処理</h3>
+            <p>通知を絞り込み、返信や確認作業だけに集中できます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="features" class="features">
-<div class="feature"><h3>超軽量</h3><p>アルミユニボディによる堅牢さと軽さ。</p></div>
-<div class="feature"><h3>超高速</h3><p>起動も計算も、すべてを短縮。</p></div>
-<div class="feature"><h3>エコ</h3><p>再生素材を活かした地球にやさしい製造。</p></div>
-</section>
+    <section id="store" class="store" aria-labelledby="store-title">
+      <div class="section-heading">
+        <p class="eyebrow">Store</p>
+        <h2 id="store-title">用途で選べる2つのモデル。</h2>
+      </div>
+      <div class="product-grid">
+        <article class="card">
+          <div class="product-visual one" aria-hidden="true">
+            <div class="product-device"></div>
+          </div>
+          <div class="meta">
+            <div>
+              <p class="tag">Standard</p>
+              <h3>Nova One</h3>
+              <p>軽さと価格のバランスに優れた定番モデル。</p>
+            </div>
+            <div class="buy-row">
+              <strong>¥79,800</strong>
+              <button type="button" data-id="n1">追加</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="product-visual air" aria-hidden="true">
+            <div class="product-device"></div>
+          </div>
+          <div class="meta">
+            <div>
+              <p class="tag">Pro</p>
+              <h3>Nova Air</h3>
+              <p>高輝度ディスプレイと大容量メモリを備えた上位モデル。</p>
+            </div>
+            <div class="buy-row">
+              <strong>¥99,800</strong>
+              <button type="button" data-id="n2">追加</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="product-visual dock" aria-hidden="true">
+            <div class="dock-device">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="meta">
+            <div>
+              <p class="tag">Accessory</p>
+              <h3>Nova Dock</h3>
+              <p>外部ディスプレイ、充電、キーボード接続をまとめる専用ドック。</p>
+            </div>
+            <div class="buy-row">
+              <strong>¥24,800</strong>
+              <button type="button" data-id="n3">追加</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <section id="specs" class="specs" aria-labelledby="specs-title">
+      <div class="section-heading">
+        <p class="eyebrow">Specs</p>
+        <h2 id="specs-title">選びやすいように、違いを一目で。</h2>
+      </div>
+      <div class="spec-table" role="table" aria-label="Nova製品の仕様比較">
+        <div class="spec-row head" role="row">
+          <div role="columnheader">項目</div>
+          <div role="columnheader">Nova One</div>
+          <div role="columnheader">Nova Air</div>
+        </div>
+        <div class="spec-row" role="row">
+          <div role="cell">重量</div>
+          <div role="cell">640g</div>
+          <div role="cell">590g</div>
+        </div>
+        <div class="spec-row" role="row">
+          <div role="cell">バッテリー</div>
+          <div role="cell">最大12時間</div>
+          <div role="cell">最大15時間</div>
+        </div>
+        <div class="spec-row" role="row">
+          <div role="cell">ストレージ</div>
+          <div role="cell">128GB</div>
+          <div role="cell">256GB</div>
+        </div>
+        <div class="spec-row" role="row">
+          <div role="cell">おすすめ用途</div>
+          <div role="cell">日常作業、メモ、資料確認</div>
+          <div role="cell">会議、外部出力、複数アプリ作業</div>
+        </div>
+      </div>
+    </section>
 
-<section id="store" class="store">
-<article class="card">
-<img src="https://picsum.photos/seed/n1/1200/800" alt="Nova One"/>
-<div class="meta"><h3>Nova One</h3><p>¥79,800</p><button data-id="n1">カートに入れる</button></div>
-</article>
-<article class="card">
-<img src="https://picsum.photos/seed/n2/1200/800" alt="Nova Air"/>
-<div class="meta"><h3>Nova Air</h3><p>¥99,800</p><button data-id="n2">カートに入れる</button></div>
-</article>
-</section>
+    <section class="process" aria-labelledby="process-title">
+      <div class="section-heading">
+        <p class="eyebrow">Setup</p>
+        <h2 id="process-title">購入後すぐに使える、シンプルな導入フロー。</h2>
+      </div>
+      <ol class="process-list">
+        <li>
+          <span>1</span>
+          <h3>アカウント連携</h3>
+          <p>メール、カレンダー、クラウドストレージを初回セットアップでまとめて接続します。</p>
+        </li>
+        <li>
+          <span>2</span>
+          <h3>ワークスペース作成</h3>
+          <p>仕事、学習、個人用など、用途ごとに通知や表示項目を切り替えられます。</p>
+        </li>
+        <li>
+          <span>3</span>
+          <h3>チームへ展開</h3>
+          <p>法人利用では端末名、権限、初期アプリを管理者側でまとめて設定できます。</p>
+        </li>
+      </ol>
+    </section>
 
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="section-heading">
+        <p class="eyebrow">Reviews</p>
+        <h2 id="reviews-title">毎日使う人の声を、購入前に確認。</h2>
+      </div>
+      <div class="review-grid">
+        <figure>
+          <blockquote>外出先で資料を開くまでの手間が減り、短い待ち時間でも作業できるようになりました。</blockquote>
+          <figcaption>営業企画 / 30代</figcaption>
+        </figure>
+        <figure>
+          <blockquote>通知を絞れるので、会議中のメモ専用端末として使いやすいです。</blockquote>
+          <figcaption>プロジェクトマネージャー / 40代</figcaption>
+        </figure>
+        <figure>
+          <blockquote>法人導入の設定が分かりやすく、新しいメンバーにも配りやすいところが助かります。</blockquote>
+          <figcaption>情報システム担当 / 30代</figcaption>
+        </figure>
+      </div>
+    </section>
 
-<section id="support" class="support">
-<h2>サポート</h2>
-<p>24時間以内にメールでご返信します。</p>
-</section>
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">購入前によくある質問。</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>法人で複数台購入できますか？</summary>
+          <p>はい。台数、納期、初期設定の内容に応じて個別にお見積もりします。</p>
+        </details>
+        <details>
+          <summary>保証期間はどれくらいですか？</summary>
+          <p>通常保証は1年間です。法人契約の場合は延長保証プランもご用意しています。</p>
+        </details>
+        <details>
+          <summary>返品や交換はできますか？</summary>
+          <p>到着後14日以内の初期不良は交換対応します。詳しい条件はサポートへお問い合わせください。</p>
+        </details>
+      </div>
+    </section>
 
+    <section id="support" class="support" aria-labelledby="support-title">
+      <div>
+        <p class="eyebrow">Support</p>
+        <h2 id="support-title">導入前の相談も、購入後の設定も。</h2>
+        <p>法人利用、複数台購入、初期設定のサポートまで、24時間以内にメールでご返信します。</p>
+      </div>
+      <a class="btn primary" href="mailto:hello@example.com">メールで相談</a>
+    </section>
+  </main>
 
-<div class="cart" id="cart"></div>
+  <aside class="cart" id="cart" aria-live="polite"></aside>
 
+  <footer class="footer">
+    <span>NAMIKI Asset Studio All Right Reserved</span>
+    <a href="#top">ページ上部へ</a>
+  </footer>
 
-<footer class="footer">© Nova</footer>
-<script src="app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

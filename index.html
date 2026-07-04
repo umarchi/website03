@@ -276,10 +276,38 @@
     <section id="support" class="support" aria-labelledby="support-title">
       <div>
         <p class="eyebrow">Support</p>
-        <h2 id="support-title">導入前の相談も、購入後の設定も。</h2>
-        <p>法人利用、複数台購入、初期設定のサポートまで、24時間以内にメールでご返信します。</p>
+        <h2 id="support-title">制作や導入の相談を、具体的に送れます。</h2>
+        <p>サイト制作、LP改善、予約フォーム、業務システム連携など、依頼したい内容を入力して送信できます。</p>
       </div>
-      <a class="btn primary" href="mailto:hello@example.com">メールで相談</a>
+      <form class="inquiry-form" id="inquiry-form">
+        <label>
+          お名前
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label>
+          メールアドレス
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          相談内容
+          <select name="category" required>
+            <option value="">選択してください</option>
+            <option value="新規サイト制作">新規サイト制作</option>
+            <option value="既存サイト改善">既存サイト改善</option>
+            <option value="フォーム・予約導線">フォーム・予約導線</option>
+            <option value="その他">その他</option>
+          </select>
+        </label>
+        <label>
+          予算感
+          <input type="text" name="budget" placeholder="例: 10万円前後">
+        </label>
+        <label class="full">
+          依頼内容
+          <textarea name="message" rows="5" placeholder="作りたいページ、希望納期、参考サイトなど" required></textarea>
+        </label>
+        <button class="full" type="submit">入力内容をメールで送る</button>
+      </form>
     </section>
   </main>
 

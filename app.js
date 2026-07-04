@@ -6,6 +6,7 @@ const products = {
 
 const cart = new Map();
 const cartEl = document.getElementById('cart');
+const inquiryForm = document.getElementById('inquiry-form');
 const formatter = new Intl.NumberFormat('ja-JP', {
   style: 'currency',
   currency: 'JPY',
@@ -51,6 +52,27 @@ document.addEventListener('click', (event) => {
   window.setTimeout(() => {
     button.textContent = '追加';
   }, 900);
+});
+
+inquiryForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  const data = new FormData(inquiryForm);
+  const lines = [
+    '仕事依頼フォームからの問い合わせ',
+    '',
+    `お名前: ${data.get('name')}`,
+    `メールアドレス: ${data.get('email')}`,
+    `相談内容: ${data.get('category')}`,
+    `予算感: ${data.get('budget') || '未入力'}`,
+    '',
+    '依頼内容:',
+    data.get('message'),
+  ];
+
+  const subject = encodeURIComponent('仕事依頼の相談');
+  const body = encodeURIComponent(lines.join('\n'));
+  window.location.href = `mailto:jobs@archi-softs.com?subject=${subject}&body=${body}`;
 });
 
 renderCart();

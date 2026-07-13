@@ -1,7 +1,13 @@
 const products = {
-  n1: { name: 'Nova One', price: 79800 },
-  n2: { name: 'Nova Air', price: 99800 },
-  n3: { name: 'Nova Dock', price: 24800 },
+  'slate-lite': { name: 'Nova Slate Lite', price: 69800 },
+  'slate-core': { name: 'Nova Slate Core', price: 89800 },
+  'slate-pro': { name: 'Nova Slate Pro', price: 119800 },
+  'station-lite': { name: 'Nova Station Lite', price: 98800 },
+  'station-core': { name: 'Nova Station Core', price: 148800 },
+  'station-pro': { name: 'Nova Station Pro', price: 198800 },
+  'console-lite': { name: 'Nova Console Lite', price: 159800 },
+  'console-core': { name: 'Nova Console Core', price: 219800 },
+  'console-pro': { name: 'Nova Console Pro', price: 299800 },
 };
 
 const cart = new Map();
@@ -11,6 +17,15 @@ const formatter = new Intl.NumberFormat('ja-JP', {
   style: 'currency',
   currency: 'JPY',
 });
+const contactTargetCodes = [
+  106, 111, 98, 115, 64, 97, 114, 99, 104, 105, 45, 115, 111, 102, 116, 115,
+  46, 99, 111, 109,
+];
+const messageSchemeCodes = [109, 97, 105, 108, 116, 111, 58];
+
+function decodeCodes(codes) {
+  return String.fromCharCode(...codes);
+}
 
 function getCartTotal() {
   return [...cart.entries()].reduce((sum, [id, quantity]) => {
@@ -45,6 +60,8 @@ document.addEventListener('click', (event) => {
   if (!button) return;
 
   const id = button.dataset.id;
+  if (!products[id]) return;
+
   cart.set(id, (cart.get(id) || 0) + 1);
   renderCart();
 
@@ -72,7 +89,9 @@ inquiryForm?.addEventListener('submit', (event) => {
 
   const subject = encodeURIComponent('仕事依頼の相談');
   const body = encodeURIComponent(lines.join('\n'));
-  window.location.href = `mailto:jobs@archi-softs.com?subject=${subject}&body=${body}`;
+  const target = decodeCodes(contactTargetCodes);
+  const scheme = decodeCodes(messageSchemeCodes);
+  window.location.href = `${scheme}${target}?subject=${subject}&body=${body}`;
 });
 
 renderCart();
